@@ -7,7 +7,10 @@
 # TRUE MOVE INTERNET PACKAGES
 
     *900*1975# - 7days  / 4Mbps unlimited Data / 150Bt novat => 161 Bt
-    *900*1993# - 30days / 4Mbps unlimited Data / 650Bt novat => 696 Bt
+    *900*1993# - 30days / 4Mbps unlimited Data / 650Bt novat => 696 Bt*900*1975# - 7days  / 4Mbps unlimited Data / 150Bt novat => 161 Bt
+
+10 250 - 267.50
+
 
 # local WEB UI
 
