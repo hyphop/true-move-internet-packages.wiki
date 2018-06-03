@@ -10,6 +10,8 @@
     *900*1797# - 7days  / 10Mbps unlimited Data / 250Bt novat => 268 Bt
     *900*1781# - 7days  /  6Mbps unlimited Data / 150Bt novat => 161 Bt
     *900*1746# - 30days /  6Mbps unlimited Data / 550Bt novat => 589 Bt
+    *900*1753# - 2days /   4Mbps unlimited Data / 39Bt novat =>      Bt
+
 
     *900*1975# - 7days  /  4Mbps unlimited Data / 150Bt novat => 161 Bt
     *900*1993# - 30days /  4Mbps unlimited Data / 650Bt novat => 696 Bt
